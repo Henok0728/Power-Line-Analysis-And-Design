@@ -1,5 +1,7 @@
 # Transmission Line System Analysis & Design
 
+![Transmission Line System](assets/images.jpg)
+
 > Analysis of power transmission line parameters—ABCD two-port matrices, voltage regulation, and transmission efficiency—modeled with unified NumPy matrix operations in Python.
 
 **Developer:** Henok Gizaw Nigatu
